@@ -1,0 +1,324 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f8f7fc;
+  color: #29263b;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 245px;
+  background: white;
+  padding: 35px 22px;
+  border-right: 1px solid #eeeaf5;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  color: #7655c8;
+  font-size: 25px;
+  margin-bottom: 55px;
+}
+
+.logo span {
+  color: #c49bfa;
+}
+
+.menu-title {
+  font-size: 11px;
+  color: #aaa3b8;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+nav {
+  display: grid;
+  gap: 12px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #777186;
+  padding: 13px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+nav a.active {
+  background: #f0eafa;
+  color: #7655c8;
+  font-weight: 700;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  color: #9a91ab;
+  font-size: 12px;
+}
+
+.sidebar-bottom span {
+  color: #956ce0;
+}
+
+.main-content {
+  flex: 1;
+  padding: 38px 5%;
+  max-width: 1500px;
+  margin: auto;
+  width: 100%;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.topbar h1 {
+  font-size: 27px;
+}
+
+.topbar p {
+  color: #9992a7;
+  margin-top: 7px;
+  font-size: 13px;
+}
+
+.avatar {
+  width: 43px;
+  height: 43px;
+  background: #e9defb;
+  color: #7655c8;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.welcome {
+  background: linear-gradient(110deg, #795bc5, #ad8be9);
+  color: white;
+  border-radius: 18px;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.welcome p {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  opacity: .8;
+}
+
+.welcome h2 {
+  font-size: 25px;
+  margin: 12px 0;
+}
+
+.welcome span {
+  font-size: 13px;
+  opacity: .85;
+}
+
+.welcome-icon {
+  font-size: 55px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.stat-card, .panel {
+  background: white;
+  border: 1px solid #efebf5;
+  border-radius: 15px;
+  padding: 23px;
+}
+
+.stat-card > span {
+  font-size: 22px;
+}
+
+.stat-card p {
+  color: #9992a7;
+  font-size: 12px;
+  margin: 12px 0 7px;
+}
+
+.stat-card h2 {
+  font-size: 25px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 20px;
+}
+
+.panel h3 {
+  font-size: 16px;
+}
+
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.panel-heading span {
+  color: #8b6acb;
+  font-size: 12px;
+}
+
+.progress-track {
+  height: 8px;
+  background: #eeeaf5;
+  border-radius: 20px;
+  margin-top: 22px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #9873dc;
+  border-radius: 20px;
+  transition: width .3s;
+}
+
+.progress-label {
+  font-size: 11px;
+  color: #9992a7;
+  margin-top: 8px;
+}
+
+.task-list {
+  margin-top: 23px;
+  display: grid;
+  gap: 19px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.task input {
+  accent-color: #8965cf;
+  width: 16px;
+  height: 16px;
+}
+
+.done {
+  text-decoration: line-through;
+  color: #aaa3b8;
+}
+
+.subject {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 23px;
+}
+
+.subject-icon {
+  width: 43px;
+  height: 43px;
+  background: #f3effb;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+}
+
+.subject strong {
+  font-size: 13px;
+}
+
+.subject p {
+  font-size: 11px;
+  color: #9992a7;
+  margin-top: 5px;
+}
+
+footer {
+  text-align: center;
+  color: #aaa3b8;
+  font-size: 11px;
+  margin-top: 35px;
+}
+
+@media (max-width: 750px) {
+  .sidebar {
+    display: none;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .main-content {
+    padding: 25px 16px;
+  }
+
+  .welcome h2 {
+    font-size: 19px;
+  }
+}
+.add-task {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+  margin-bottom: 20px;
+}
+
+.add-task input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #e6def3;
+  border-radius: 10px;
+  outline: none;
+  color: #29243b;
+}
+
+.add-task input:focus {
+  border-color: #8965cf;
+}
+
+.add-task button {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 16px;
+  background: #8965cf;
+  color: white;
+  font-weight: 600;
+}
+
+.add-task button:hover {
+  background: #7655c8;
+}
